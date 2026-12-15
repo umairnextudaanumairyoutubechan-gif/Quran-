@@ -1,0 +1,118 @@
+MASTER FILE — MANAHIL-E-QURAN ACADEMY LANDING WEBSITE
+For Google AI Studio / coding assistant
+
+PROJECT GOAL
+Build a professional, multi-page website/landing experience for Manahil-e-Quran Academy using the official website below for factual academy information and the reference videos/images I will upload for the exact visual design.
+
+OFFICIAL WEBSITE (CONTENT REFERENCE ONLY)
+https://Quran.pajee.org
+
+IMPORTANT: I will provide the design references separately:
+1. Desktop/laptop reference video.
+2. Mobile reference video.
+3. One or more reference screenshots/images, if needed.
+
+The reference videos and images are the source of truth for the design. The existing academy website is the source of truth for academy facts and content. Do not confuse these two roles.
+
+NON-NEGOTIABLE DESIGN RULE — MATCH MY REFERENCES
+Before writing or changing code:
+- Watch the complete desktop reference video and the complete mobile reference video.
+- Inspect every supplied reference image carefully.
+- Identify the page structure, section order, layout, widths, heights, spacing, typography, colors, borders, shadows, image treatment, buttons, navigation, animations, transitions, sticky elements, and scroll behavior.
+- Make a short internal checklist of the visible design requirements, then implement them.
+- Reproduce the supplied design as faithfully as possible. The reference is not merely inspiration.
+- Do not redesign, modernize, simplify, reinterpret, or replace the reference design with your own preferred style.
+- Do not change the theme, color palette, typography, section order, proportions, alignment, spacing, or component appearance unless the reference itself shows that change.
+- Do not add decorative elements or sections that are not in the reference, except for the academy content/pages explicitly required below. Integrate that content into the reference's visual language.
+- Do not use a generic template.
+- Do not claim a perfect match without checking the result against the references.
+
+DESKTOP AND MOBILE MUST BE HANDLED SEPARATELY
+- Treat the desktop video as the exact visual reference for desktop/laptop/PC.
+- Treat the mobile video as the exact visual reference for mobile.
+- Reproduce the layout shown in each reference at its intended screen size.
+- Do not simply shrink the desktop layout to make the mobile version.
+- Use responsive breakpoints and device-specific layout rules where needed.
+- Check at multiple widths so the page does not break between the supplied reference sizes.
+- Avoid horizontal scrolling, overlapping content, clipped text, distorted media, and unexpected spacing.
+- If the two references appear to differ, follow the appropriate reference for that device.
+- If a required detail is genuinely unclear or the references conflict, ask me one concise question before making a major visual decision. Do not guess.
+
+VIDEO AREA — PLACEHOLDER NOW, MY VIDEO LATER
+The landing page must include a prominent video area in the exact location and style shown in my design reference.
+- I will choose/provide the actual promotional video later.
+- For now, create a clearly marked video placeholder that I can replace easily.
+- Do not invent, generate, or permanently embed a promotional video.
+- Keep the video area’s dimensions, aspect ratio, border radius, controls, spacing, and placement consistent with the reference.
+- Make it responsive on desktop and mobile.
+- Immediately below this video, place a clear link/button to the official main website:
+  https://Quran.pajee.org
+- Suggested link text: “Visit Our Main Website”.
+- The link must open the official website in a new tab.
+- Do not place this official website link somewhere else instead of directly below the video.
+
+MULTI-PAGE REQUIREMENT
+This must be a multi-page website, not one long page pretending to be multiple pages.
+Create separate pages/routes for the sections that make sense based on the official website and the supplied design. For example, where supported by verified source content:
+- Home
+- About the Academy
+- Courses
+- Course detail pages (if appropriate)
+- How Online Classes Work
+- Contact / Admission
+
+Use a consistent shared header, footer, navigation, and visual system matching the references. Navigation must open the correct separate page/route. Do not create dead links or fake pages. If the supplied reference clearly shows a different page structure, follow that structure.
+
+CONTENT AND FACTUAL ACCURACY
+- Visit and inspect https://Quran.pajee.org before writing academy-specific content.
+- Use only information that is actually available on the official website or information I provide.
+- Accurately reflect the academy’s real courses, services, teaching approach, contact details, prices, schedules, and policies only when verified.
+- Do not invent course names, prices, discounts, teacher names, qualifications, student counts, reviews, testimonials, certifications, contact numbers, or guarantees.
+- If a detail is unavailable, omit it or mark it clearly for me to fill in later.
+- Write clear, professional website copy suitable for an international audience interested in online Quran learning.
+- Keep the content readable and concise. Do not overcrowd the design.
+
+FUNCTIONAL REQUIREMENTS
+- All navigation items and buttons must work.
+- The video placeholder must be easy to replace with my later video file or hosted video URL.
+- The official website link below the video must work.
+- Contact and admission forms must have real validation and a clearly explained integration requirement. Do not pretend a form submission succeeded if no backend/service is connected.
+- Use verified WhatsApp/contact details only.
+- Ensure keyboard accessibility, readable contrast, descriptive labels, and sensible focus states without changing the reference design unnecessarily.
+- Optimize images and media; avoid unnecessary heavy libraries and effects.
+- Add appropriate page titles and basic SEO metadata.
+
+IMPLEMENTATION RULES
+- First inspect the existing project files and identify the current framework, build system, and conventions.
+- Preserve the existing project setup. Do not replace the framework or rewrite unrelated files without a clear reason.
+- Build reusable components for repeated elements, while keeping each required page as a separate route/page.
+- Keep code clean, maintainable, and organized.
+- Do not leave broken imports, placeholder links, console errors, or unfinished components.
+- Use supplied assets where available. Do not substitute unrelated stock imagery for specific reference assets.
+- Do not remove or overwrite existing work unless necessary; explain any necessary structural changes.
+- After implementation, run the available build/check commands and fix errors.
+
+REQUIRED WORKFLOW
+Step 1: Review all reference videos/images and the official academy website.
+Step 2: Summarize the design you observed: desktop layout, mobile layout, page structure, and key visual rules. Do not start coding until you have reviewed all provided references.
+Step 3: Identify any missing information that blocks implementation. Ask only essential questions.
+Step 4: Implement the separate pages and responsive layouts.
+Step 5: Compare the result against the reference videos at matching screen sizes.
+Step 6: Fix visual differences, broken interactions, and responsive issues.
+Step 7: Report what is complete and list any content/assets I still need to provide, especially the final promotional video.
+
+FINAL PRIORITY ORDER
+1. Faithful reproduction of my desktop and mobile design references.
+2. Correct separate pages and working navigation.
+3. Correct academy information from the official website.
+4. Video placeholder with the official website link immediately beneath it.
+5. Responsive behavior, functionality, accessibility, and performance.
+
+If you cannot access or analyze an uploaded video, tell me clearly and ask for screenshots or another supported format. Never pretend you watched a reference that you could not inspect.
+
+
+========================================================================
+SHORT PROMPT TO PASTE WITH THIS FILE
+========================================================================
+
+Read and follow the attached MASTER FILE. First inspect the current project, then review BOTH reference videos (desktop and mobile) and any reference images I upload. The videos/images define the exact design; https://Quran.pajee.org is only the source for verified academy content. Do not start coding until you have analyzed all references and summarized the desktop/mobile design. Reproduce the references faithfully without redesigning them. Build a real multi-page site with separate routes. Put a replaceable promotional-video placeholder in the exact reference location, and place https://Quran.pajee.org directly below it as a working link. Do not invent academy facts. Ask me only about essential missing details. Then implement, test, and compare the result against the references.
